@@ -19,7 +19,7 @@ python · postgres · supabase · docker
 <p align="center">
 <sub>
 CS @ Nirma University — CGPA 8.77<br/>
-Joint Secretary, CSI Nirma — 2300+ hackathon participants<br/>
+Ex. Joint Secretary, CSI Nirma <br/>
 LeetCode peak 1823 — top 7.76% globally
 </sub>
 </p>
