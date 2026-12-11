@@ -10,11 +10,10 @@
 
 i was going to write a little introduction here.
 
-somewhere along the way i ended up reading about galactic rotation curves.
+somewhere along the way i ended up reading about space stuff.
 
 anyway, i make software. most of it starts with *what if…*
 
-[what if you could write code in gujarati?](https://github.com/Harsh-Halan1/GujLang)<br>
 [what if you called a restaurant and an AI took your order?](https://github.com/hrushi2501/Rasoi-AI)<br>
 [what if you could make a galaxy out of five keyboard characters?](scripts/galaxy.py)
 
