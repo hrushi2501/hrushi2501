@@ -6,7 +6,7 @@
   </picture>
 </p>
 
-### hey, i’m hrushi.
+### hey, i’m [hrushi bhanvadiya](https://www.hrushi.tech/).
 
 i was going to write a little introduction here.
 
@@ -15,6 +15,6 @@ somewhere along the way i ended up reading about space stuff.
 anyway, i make software. most of it starts with *what if…*
 
 [what if you called a restaurant and an AI took your order?](https://github.com/hrushi2501/Rasoi-AI)<br>
-[what if you could make a galaxy out of five keyboard characters?](scripts/galaxy.py)
+[what if you could make a galaxy out of five keyboard characters?](https://www.hrushi.tech/work/galaxy/) · [the python script](scripts/galaxy.py)
 
 *oh, and there’s a quasar hiding up there.*
